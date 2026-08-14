@@ -1,0 +1,298 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+/* Exercise 1 */
+.ex1-container {
+    width: 300px;
+    height: 300px;
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+}
+
+.ex1-box {
+    width: 100px;
+    height: 100px;
+    background-color: darkgreen;
+}
+
+/* Exercise 2 */
+.ex2-container {
+    width: 300px;
+    height: 300px;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ex2-box {
+    width: 100px;
+    height: 100px;
+    background-color: darkgreen;
+}
+
+/* Exercise 3 */
+.ex3-navbar {
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    max-width: 800px;
+}
+
+.ex3-item {
+    flex: 1;
+    min-width: 120px;
+    background-color: lightgoldenrodyellow;
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Exercise 4 */
+.ex4-card {
+    width: 200px;
+    border: 1px solid orange;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.ex4-img {
+    width: 150px;
+    height: 150px;
+    background-color: lightgray;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.ex4-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.ex4-role {
+    font-size: 14px;
+}
+
+/* Exercise 5 */
+.ex5-card {
+    width: 250px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.ex5-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.ex5-img {
+    width: 150px;
+    height: 150px;
+    background-color: lightgray;
+    margin-bottom: 15px;
+}
+
+.ex5-desc {
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.ex5-btn {
+    width: 100%;
+    background-color: lightgoldenrodyellow;
+    border: 1px solid #ccc;
+    padding: 8px;
+    cursor: pointer;
+}
+
+/* Exercise 6 */
+.ex6-card {
+    max-width: 400px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    display: flex;
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+.ex6-img {
+    width: 150px;
+    height: 150px;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    color: #666;
+}
+
+.ex6-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.ex6-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.ex6-desc {
+    font-size: 14px;
+    color: #333;
+}
+
+.ex6-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Exercise 7 */
+.ex7-card {
+    max-width: 400px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.ex7-quote {
+    font-style: italic;
+    font-size: 16px;
+}
+
+.ex7-author-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.ex7-avatar {
+    width: 50px;
+    height: 50px;
+    background-color: lightgray;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    color: #666;
+}
+
+.ex7-name {
+    font-weight: bold;
+}
+
+/* Exercise 8 */
+.ex8-card {
+    width: 200px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.ex8-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.ex8-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: orange;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+    width: 100%;
+    padding-bottom: 5px;
+}
+
+.ex8-desc {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.ex8-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ex8-btn {
+    width: 100%;
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Exercise 9 */
+.ex9-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.ex9-card {
+    width: 200px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Exercise 10 */
+.ex10-footer {
+    background-color: salmon;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    color: white;
+}
+
+.ex10-col {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ex10-bottom {
+    width: 100%;
+    margin-top: 10px;
+}
